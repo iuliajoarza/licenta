@@ -1,0 +1,29 @@
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Numerical Computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Progress Bars
+tqdm>=4.65.0
+
+# Training Monitoring
+tensorboard>=2.13.0
+
+# Optional: Pre-trained Models
+timm>=0.9.0
+
+# Optional: Experiment Tracking
+# wandb>=0.15.0
+
+# Optional: Additional Metrics
+# scikit-image>=0.21.0
